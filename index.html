@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 500px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: inline-block;
+            border: 1px solid black;
+            padding: 5px;
+            margin-bottom: 5px;
+        }
+
+        input, select {
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+
+        .buttons {
+            margin-top: 10px;
+        }
+
+        .buttons input {
+            padding: 8px 15px;
+        }
+
+        .logo {
+            display: block;
+            margin: auto;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Logo Above Title -->
+        <img src="stdform.png" alt="School Logo" class="logo">
+        <br>
+
+        <h2>Student Registration Form</h2>
+        <br>
+
+        <form>
+
+            <label>Full Name:</label><br>
+            <input type="text" name="name" required>
+            <br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" name="email" required>
+            <br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob" required>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <br><br>
+
+            <label>Hobbies:</label><br>
+            <input type="checkbox" name="hobbies" value="Reading"> Reading
+            <input type="checkbox" name="hobbies" value="Sports"> Sports
+            <input type="checkbox" name="hobbies" value="Music"> Music
+            <br><br>
+
+            <label>Main Course Subject:</label><br>
+            <select name="course">
+                <option value="">-- Select Course --</option>
+                <option value="IT">IT</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Business IT">Business IT</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+            <br><br>
+
+            <div class="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
